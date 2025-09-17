@@ -1,0 +1,249 @@
+@import url("./reset.css");
+.flex {
+  display: flex;
+}
+
+body {
+  height: 100vh;
+  background-image: url(../img/background.jpg);
+  background-size: cover;
+  position: relative;
+}
+body::after {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  left: 0;
+  top: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  z-index: -1;
+}
+
+header {
+  z-index: 1000;
+  border: 1px solid #acacac;
+  border-top: 1px solid #acacac;
+  text-align: center;
+  font-size: 20px;
+}
+header h1 {
+  margin-bottom: 30px;
+  margin-top: 10px;
+}
+header h1 a {
+  display: block;
+}
+header h1 a img {
+  width: 10%;
+}
+header .inner {
+  border-bottom: 1px solid #aaa;
+  border-top: 1px solid #aaa;
+}
+header .inner .menuwrap {
+  width: 1200px;
+  margin: 0 auto;
+  text-align: center;
+  justify-content: space-between;
+  height: 60px;
+  align-items: center;
+}
+header .inner .menuwrap ul li {
+  padding: 5px 10px;
+}
+header .inner .menuwrap ul.menu {
+  width: 900px;
+  justify-content: space-between;
+}
+header .inner .menuwrap ul.menu li {
+  color: #fff;
+}
+header .inner .menuwrap ul.gnb {
+  width: 297px;
+  justify-content: space-evenly;
+}
+header .inner .menuwrap ul.gnb li {
+  color: #ffffff;
+  border-radius: 100px;
+  transition: 0.3s;
+}
+header .inner .menuwrap ul.gnb li.shop {
+  border: 1px solid #fff;
+}
+header .inner .menuwrap ul.gnb li:hover {
+  background: #239c52;
+}
+header .inner .menuwrap ul.gnb li.club {
+  border: 1px solid #239c52;
+  background: #239c52;
+}
+
+main {
+  width: 40%;
+  position: absolute;
+  z-index: 999;
+  left: 10%;
+  top: 30%;
+}
+main figure {
+  width: 100%;
+  border: 5px solid #fff;
+  transition: 0.3s;
+}
+main figure.on {
+  transform: translateY(-300px);
+  opacity: 0;
+}
+main figure video {
+  width: 100%;
+  vertical-align: top;
+}
+main span.car {
+  position: absolute;
+  right: -400px;
+  bottom: -130px;
+  transition: 0.5s;
+}
+main span.car.on {
+  transform: translateX(500px);
+}
+main span.car img {
+  width: 600px;
+}
+main ul.menu {
+  margin-top: 1rem;
+  justify-content: center;
+  transition: 0.3s;
+  gap: 1rem;
+}
+main ul.menu li:hover a.menu1 {
+  background: #239c52;
+}
+main ul.menu li:hover a.menu2 {
+  background: #ff6347;
+}
+main ul.menu li a {
+  display: inline-block;
+  padding: 10px 20px;
+  border: 2px solid #fff;
+  border-radius: 999px;
+  color: #fff;
+}
+main ul.menu.on {
+  transform: translateY(100px);
+  opacity: 0;
+}
+
+#sect1 {
+  width: 70%;
+  background: rgba(0, 0, 0, 0.5);
+  padding: 1rem;
+  position: absolute;
+  z-index: 99;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  height: 439px;
+  display: none;
+}
+#sect1 ul {
+  gap: 1rem;
+  opacity: 0;
+  height: 100%;
+}
+#sect1 ul li {
+  flex: 1;
+  color: #fff;
+}
+#sect1 ul li figure {
+  border: 1px solid #fff;
+}
+#sect1 ul li figure img {
+  width: 100%;
+}
+#sect1 ul li h3 {
+  color: #ffc107;
+  padding: 1rem 0;
+  font-size: 13px;
+  text-align: center;
+}
+#sect1 ul li p {
+  font-size: 13px;
+}
+#sect1 ul a.close {
+  right: 10px;
+  top: 10px;
+  position: absolute;
+  z-index: 100;
+  background: #fff;
+  border-radius: 50%;
+}
+#sect1 span.line {
+  position: absolute;
+  background: #fff;
+}
+#sect1 span.line.line1, #sect1 span.line.line3 {
+  height: 2px;
+  width: 0;
+}
+#sect1 span.line.line2, #sect1 span.line.line4 {
+  width: 2px;
+  height: 0;
+}
+#sect1 span.line.line1 {
+  left: 0;
+  top: 0;
+}
+#sect1 span.line.line2 {
+  top: 0;
+  right: 0;
+}
+#sect1 span.line.line3 {
+  right: 0;
+  bottom: 0;
+}
+#sect1 span.line.line4 {
+  bottom: 0;
+  left: 0;
+}
+
+#sect2 {
+  background: #333;
+  left: 0;
+  width: 100%;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 100;
+  transition: 0.35s;
+  position: absolute;
+  height: 0;
+  overflow: hidden;
+}
+#sect2 h1 {
+  color: #fff;
+  position: absolute;
+  left: 1%;
+  top: 4%;
+}
+#sect2 ul {
+  flex-wrap: wrap;
+  align-items: center;
+  height: 400px;
+  position: relative;
+}
+#sect2 ul li {
+  padding: 5px 10px;
+}
+#sect2 ul li img {
+  width: 300px;
+  height: 170px;
+}
+#sect2 ul a.sect2-close {
+  right: 10px;
+  top: 10px;
+  position: absolute;
+  z-index: 100;
+  background: #fff;
+  border-radius: 50%;
+}

@@ -1,0 +1,105 @@
+@import url("./reset.css");
+@font-face {
+  font-family: GowunDodum-Regular;
+  src: url(./font/GowunDodum-Regular.ttf);
+}
+.flex {
+  display: flex;
+}
+
+.content_b {
+  justify-content: space-between;
+}
+
+.align_c {
+  align-items: center;
+}
+
+section {
+  height: 100vh;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+h1 {
+  font-family: "GowunDodum-Regular";
+  font-size: 60px;
+  text-align: center;
+  line-height: 1.6;
+}
+
+h2 {
+  font-size: 52px;
+  font-family: "GowunDodum-Regular";
+  line-height: 1.6;
+}
+
+p {
+  font-size: 24px;
+  font-family: "GowunDodum-Regular";
+  line-height: 1.6;
+}
+
+article {
+  width: 50%;
+}
+
+.desc {
+  padding: 8% 15%;
+}
+
+#sec1 {
+  background-image: url(./images/bg.jpg);
+}
+#sec1 .art2 {
+  text-align: center;
+  display: flex;
+  justify-content: center;
+}
+#sec1 .art2 figure {
+  width: 600px;
+}
+#sec1 .art2 figure img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+#sec2 {
+  background-image: url(./images/bg_r-01.jpg);
+  background-position: 0;
+}
+
+#sec3 figure {
+  text-align: center;
+}
+#sec3 figure img {
+  width: 200px;
+}
+#sec3 .text {
+  padding: 20px;
+}
+
+#sec4 {
+  background-image: url(./images/bg_r-01.jpg);
+}
+#sec4 figure {
+  width: 500px;
+  margin-top: 50px;
+}
+#sec4 figure img {
+  width: 70%;
+}
+
+#sec5 {
+  padding: 20px;
+}
+#sec5 h2 {
+  padding: 8% 15%;
+}
+#sec5 figure {
+  width: 95%;
+}
+#sec5 figure img {
+  width: 100%;
+}

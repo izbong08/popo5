@@ -1,0 +1,860 @@
+@import url("./reset.css");
+@font-face {
+  font-family: Metropolis-Regular;
+  src: url(../fonts/Metropolis-Regular.woff);
+}
+@font-face {
+  font-family: Metropolis-Medium;
+  src: url(../fonts/Metropolis-Medium.woff);
+}
+.flex {
+  display: flex;
+}
+
+.content-b {
+  justify-content: space-between;
+}
+
+.align-c {
+  align-items: center;
+}
+
+body {
+  position: relative;
+  font-family: "Metropolis-Medium";
+  font-size: 18px;
+  font-weight: 300;
+  color: #666;
+  height: 100%;
+}
+
+#wrap {
+  position: relative;
+  width: 100%;
+  min-width: 1743px;
+}
+
+header {
+  background: #fff;
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: auto;
+  width: 100%;
+  height: 155px;
+  padding: 0 80px;
+  z-index: 20;
+}
+header a {
+  display: block;
+}
+header a.logo {
+  position: absolute;
+  top: 70px;
+  left: 50%;
+  right: auto;
+  width: 180px;
+  transform: translateX(-50%);
+  width: 180px;
+  height: 48px;
+  z-index: 99;
+}
+header a.logo h1 {
+  width: 100%;
+  height: 100%;
+  text-indent: -9999px;
+  background-image: url(../image/header-logo.png);
+  background-size: 100%, 100%;
+  background-repeat: no-repeat;
+}
+header .utill {
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  justify-items: flex-end;
+  width: 100%;
+  padding: 20px 0;
+  min-width: 1743px;
+}
+header .utill a {
+  position: relative;
+  display: block;
+  font-size: 15px;
+  font-weight: 400;
+  color: #666;
+  line-height: 36px;
+  white-space: nowrap;
+}
+header .utill a:nth-child(1) {
+  margin-right: 15px;
+  padding-right: 15px;
+}
+header .utill a.wedding {
+  width: 117px;
+  height: 36px;
+  margin-left: 26px;
+  margin-right: 5px;
+  padding: 11px 15px 0 34px;
+  font-size: 15px;
+  font-weight: 500;
+  color: #fff;
+  line-height: 1;
+  text-align: center;
+  border-radius: 50px;
+  background: url(../image/wedding-icon.png) left 15px center no-repeat #f78192;
+}
+header .utill a.mall {
+  width: 112px;
+  height: 36px;
+  padding: 0px 9px;
+  font-size: 15px;
+  font-weight: 500;
+  color: #fff;
+  text-align: center;
+  border-radius: 50px;
+  border: 1px solid #9badb6;
+  background: #9badb6;
+}
+header nav {
+  min-width: 1743px;
+  position: relative;
+  flex-wrap: wrap;
+  height: 78px;
+  background: #fff;
+}
+header nav ul.gnb1 {
+  flex-wrap: wrap;
+  position: absolute;
+  left: 60px;
+}
+header nav ul.gnb1 li.one_dep {
+  padding-right: 40px;
+}
+header nav ul.gnb1 li.one_dep:nth-child(1) a {
+  width: 125px;
+}
+header nav ul.gnb1 li.one_dep:nth-child(2) a {
+  width: 134px;
+}
+header nav ul.gnb1 li.one_dep:nth-child(3) a {
+  width: 165px;
+}
+header nav ul.gnb1 li.one_dep:nth-child(4) a {
+  width: 218px;
+}
+header nav ul.gnb1 li.one_dep a {
+  display: inline-block;
+  height: 36px;
+  position: relative;
+}
+header nav ul.gnb1 li.one_dep a span {
+  font-size: 16px;
+  font-weight: 300;
+  line-height: 36px;
+  color: #333;
+  position: absolute;
+  width: 100%;
+}
+header nav ul.gnb1 li.one_dep a span.one {
+  display: block;
+}
+header nav ul.gnb1 li.one_dep a span.hover {
+  display: none;
+}
+header nav ul.gnb1 li.one_dep ul.two_dep {
+  display: none;
+  padding: 10px 0 0;
+}
+header nav ul.gnb1 li.one_dep ul.two_dep a {
+  display: block;
+  padding: 5px 0;
+}
+header nav ul.gnb2 {
+  position: absolute;
+  right: 20px;
+  padding-left: 100px;
+  padding-right: 80px;
+  flex-wrap: wrap;
+  padding-bottom: 85px;
+}
+header nav ul.gnb2 li.one_dep {
+  padding-left: 40px;
+}
+header nav ul.gnb2 li.one_dep:first-child {
+  padding-left: 0;
+}
+header nav ul.gnb2 li.one_dep a {
+  display: inline-block;
+}
+header nav ul.gnb2 li.one_dep a span {
+  font-size: 16px;
+  font-weight: 500;
+  color: #333;
+  line-height: 36px;
+}
+header nav ul.gnb2 li.one_dep ul.two_dep {
+  text-align: left;
+  display: none;
+  padding: 10px 0 0;
+}
+header nav ul.gnb2 li.one_dep ul.two_dep a {
+  display: block;
+  padding: 5px 0;
+}
+header .gnb_search a.search_btn {
+  display: block;
+  position: absolute;
+  top: 84px;
+  right: 126px;
+  width: 17px;
+  height: 18px;
+  text-indent: -9999px;
+  background: url(../image/gnb-search-btn.png) center no-repeat;
+}
+header .all_menu a.menu_btn {
+  display: block;
+  position: absolute;
+  top: 84px;
+  right: 80px;
+  width: 26px;
+  height: 18px;
+  text-indent: -9999px;
+  background: url(image/all-menu-btn.png) center no-repeat;
+}
+
+main {
+  position: relative;
+  width: 100%;
+}
+main #contents {
+  padding-top: 115px;
+}
+
+#sec1 {
+  position: relative;
+  width: 100%;
+  height: calc(100vh - 280px);
+  margin-top: 85px;
+}
+#sec1 a {
+  z-index: 99;
+}
+#sec1 a:hover p {
+  opacity: 1;
+}
+#sec1 a p {
+  font-size: 15px;
+  color: #333;
+  font-weight: 300;
+  opacity: 0;
+}
+#sec1 a.pre {
+  position: absolute;
+  height: 150px;
+  width: 70px;
+  left: 0px;
+  top: 50%;
+  transform: translateY(-50%);
+  pointer-events: none;
+}
+#sec1 a.pre p {
+  position: absolute;
+  top: 50%;
+  right: -10px;
+  transform: translateY(-50%) rotate(-90deg);
+}
+#sec1 a.next {
+  position: absolute;
+  height: 150px;
+  width: 70px;
+  right: -15px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+#sec1 a.next p {
+  position: absolute;
+  top: 50%;
+  left: -25px;
+  transform: translateY(-50%) rotate(90deg);
+}
+#sec1 a path {
+  stroke: #c9c9c9;
+  stroke-width: 4;
+  fill: transparent;
+  transition: 0.6s;
+  stroke-linecap: round;
+}
+
+#sec2 {
+  position: relative;
+  width: 100%;
+  margin: 147px 0 80px;
+}
+#sec2 p.tit {
+  position: relative;
+  width: 100%;
+  text-align: center;
+  color: #333;
+  font-size: 50px;
+}
+#sec2 a.more_btn {
+  position: absolute;
+  top: 14px;
+  right: 240px;
+  font-size: 16px;
+}
+#sec2 a.more_btn::after {
+  content: "";
+  display: inline-block;
+  width: 30px;
+  height: 1px;
+  background: #666;
+  vertical-align: middle;
+  margin-left: 14px;
+}
+#sec2 .inner {
+  position: relative;
+  width: 100%;
+  margin-top: 41px;
+}
+#sec2 .inner .roll {
+  position: relative;
+  width: calc(100% - 320px);
+  min-width: 1583px;
+  height: 800px;
+  margin: auto;
+}
+#sec2 .inner .roll .tab_btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  left: 0;
+  width: 300px;
+  height: 150px;
+}
+#sec2 .inner .roll .tab_btn ul li {
+  height: 17px;
+  margin-bottom: 27px;
+  width: 100%;
+  display: block;
+  font-size: 16px;
+  color: #999;
+  cursor: pointer;
+}
+#sec2 .inner .roll .tab_btn ul li.on {
+  font-size: 22px;
+  color: #0890c0;
+  font-weight: bold;
+}
+#sec2 .inner .roll .sec2_video_container {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 710px;
+  height: 800px;
+  overflow: hidden;
+}
+#sec2 .inner .roll .sec2_video_container .video_wrap {
+  width: 400%;
+  transition: 0.5s;
+}
+#sec2 .inner .roll .sec2_video_container .video_wrap .video_slide {
+  overflow: hidden;
+  width: 25%;
+  height: 800px;
+  position: relative;
+}
+#sec2 .inner .roll .sec2_video_container .video_wrap .video_slide video {
+  position: absolute;
+  left: -40%;
+  display: block;
+}
+#sec2 .inner .roll .sec2_txt {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  right: 0;
+  width: 390px;
+  height: 100%;
+  overflow: hidden;
+}
+#sec2 .inner .roll .sec2_txt .txt_wrap {
+  height: 400%;
+}
+#sec2 .inner .roll .sec2_txt .txt_wrap .txt {
+  overflow: hidden;
+  height: 25%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+#sec2 .inner .roll .sec2_txt .txt_wrap .txt .txt_inner {
+  position: relative;
+  top: 100px;
+  opacity: 0;
+  transition: 1s;
+}
+#sec2 .inner .roll .sec2_txt .txt_wrap .txt .txt_inner.on {
+  opacity: 1;
+  top: 0;
+}
+#sec2 .inner .roll .sec2_txt .txt_wrap .txt p.txt1 {
+  font-size: 40px;
+  font-weight: 500;
+  color: #333;
+  line-height: 54px;
+  letter-spacing: -3px;
+  word-break: keep-all;
+}
+#sec2 .inner .roll .sec2_txt .txt_wrap .txt p.txt2 {
+  font-size: 20px;
+  line-height: 30px;
+  margin-top: 24px;
+}
+
+#sec3 {
+  position: relative;
+  width: 100%;
+  padding: 150px 0;
+  background: #f4f7fa;
+  overflow: hidden;
+}
+#sec3 p.tit {
+  position: relative;
+  width: 100%;
+  text-align: center;
+  color: #333;
+  font-size: 50px;
+}
+#sec3 a {
+  z-index: 99;
+}
+#sec3 a:hover p {
+  opacity: 1;
+}
+#sec3 a p {
+  font-size: 15px;
+  color: #333;
+  font-weight: 300;
+  opacity: 0;
+}
+#sec3 a.more_btn {
+  position: absolute;
+  top: 170px;
+  right: 240px;
+  font-size: 16px;
+}
+#sec3 a.more_btn::after {
+  content: "";
+  display: inline-block;
+  width: 30px;
+  height: 1px;
+  background: #666;
+  vertical-align: middle;
+  margin-left: 14px;
+}
+#sec3 a.pre p {
+  position: absolute;
+  top: 50%;
+  right: -50px;
+  transform: translateY(-50%) rotate(-90deg);
+  color: #fff;
+}
+#sec3 a.next p {
+  position: absolute;
+  top: 50%;
+  left: -25px;
+  transform: translateY(-50%) rotate(90deg);
+  color: #fff;
+}
+#sec3 a path {
+  stroke: #c9c9c9;
+  stroke-width: 4;
+  fill: transparent;
+  transition: 0.6s;
+  stroke-linecap: round;
+}
+#sec3 .tab {
+  text-align: center;
+  margin-top: 43px;
+  justify-content: center;
+}
+#sec3 .tab ul li.on a {
+  font-weight: bold;
+  color: #0890c0;
+}
+#sec3 .tab ul li a {
+  font-size: 22px;
+  color: #888;
+  vertical-align: top;
+}
+#sec3 .tab ul span {
+  display: inline-block;
+  width: 2px;
+  height: 20px;
+  margin: 0 26px;
+  background: #ddd;
+  vertical-align: top;
+}
+#sec3 .sec3_inner {
+  position: relative;
+  width: 1420px;
+  height: 720px;
+  margin: 0 auto;
+}
+#sec3 .sec3_inner .sec3_roll {
+  position: absolute;
+  margin: 50px auto 0;
+  opacity: 0;
+}
+#sec3 .sec3_inner .sec3_roll.on {
+  opacity: 1;
+}
+#sec3 .sec3_inner .sec3_roll .sec3_txt {
+  position: absolute;
+  left: 100px;
+  top: 100px;
+}
+#sec3 .sec3_inner .sec3_roll .sec3_txt p {
+  color: #fff;
+}
+#sec3 .sec3_inner .sec3_roll .sec3_txt p.hash span {
+  height: 30px;
+  padding: 5px 10px;
+  font-size: 16px;
+  line-height: 30px;
+  border: 1px solid #fff;
+  border-radius: 15px;
+  color: #fff;
+}
+#sec3 .sec3_inner .sec3_roll .sec3_txt p.tit3 {
+  margin-top: 30px;
+  font-size: 30px;
+  font-weight: bold;
+}
+#sec3 .sec3_inner .sec3_roll .sec3_txt p.txt3 {
+  margin: 30px 0;
+  font-size: 18px;
+  line-height: 30px;
+}
+#sec3 .sec3_inner .sec3_roll .sec3_txt .sec3_btn {
+  height: 50px;
+  padding: 0 29px;
+  font-size: 16px;
+  font-weight: 500;
+  width: 108px;
+  line-height: 50px;
+  border: 1px solid #fff;
+  color: #fff;
+}
+
+#sec4 {
+  position: relative;
+  width: 100%;
+  background: #f4f7fa;
+  padding: 150px 0;
+}
+#sec4 p.tit {
+  font-size: 50px;
+  font-weight: 300;
+  color: #333;
+  line-height: 62px;
+  letter-spacing: 4.5px;
+  text-align: center;
+}
+#sec4 .inner {
+  position: relative;
+  width: 100%;
+  margin-top: 41px;
+}
+#sec4 .inner .roll {
+  position: relative;
+  width: 1440px;
+  height: 710px;
+  margin: auto;
+}
+#sec4 .inner .roll .sec4_txt {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  left: -10px;
+  font-size: 26px;
+  line-height: 40px;
+  color: #333;
+}
+#sec4 .inner .roll .sec4_img_container {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 710px;
+  height: 710px;
+  overflow: hidden;
+}
+#sec4 .inner .roll .sec4_img_container .img_wrap {
+  width: 300%;
+  transition: 0.5s;
+}
+#sec4 .inner .roll .sec4_img_container .img_wrap .img_slide {
+  overflow: hidden;
+  width: 33.333%;
+  height: 800px;
+  position: relative;
+}
+#sec4 .inner .roll .tab_btn4 {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  right: -35px;
+  width: 350px;
+}
+#sec4 .inner .roll .tab_btn4 ul li.on {
+  color: #0890c0;
+}
+#sec4 .inner .roll .tab_btn4 ul li a {
+  display: block;
+  padding: 40px 0;
+  border-bottom: 1px solid #ebebeb;
+  word-break: keep-all;
+}
+#sec4 .inner .roll .tab_btn4 ul li a strong {
+  font-size: 16px;
+  display: block;
+}
+#sec4 .inner .roll .tab_btn4 ul li a span {
+  font-size: 20px;
+  line-height: 32px;
+  margin-top: 15px;
+  display: block;
+}
+
+#sec5 {
+  margin: 150px 0;
+  position: relative;
+}
+#sec5 .sec5_inner {
+  width: 1440px;
+  margin: 0 auto;
+}
+#sec5 .sec5_inner p.tit {
+  text-align: center;
+  font-size: 50px;
+  color: #333;
+  letter-spacing: 2px;
+}
+#sec5 .sec5_inner .sec5_imgbox {
+  margin-top: 40px;
+}
+#sec5 .sec5_inner .sec5_imgbox ul {
+  flex-wrap: wrap;
+}
+#sec5 .sec5_inner .sec5_imgbox ul li {
+  width: calc(25% - 10px);
+  padding: 20px;
+}
+#sec5 .sec5_inner .sec5_imgbox ul li a {
+  display: block;
+  width: 330px;
+  height: 330px;
+  overflow: hidden;
+}
+#sec5 .sec5_inner .sec5_imgbox ul li a img {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+#sec5 .sec5_inner .sec5_sns {
+  margin-top: 50px;
+}
+#sec5 .sec5_inner .sec5_sns ul {
+  justify-content: center;
+}
+#sec5 .sec5_inner .sec5_sns ul li {
+  margin: 0 23px;
+}
+#sec6 {
+  margin-top: 150px;
+  position: relative;
+  overflow: hidden;
+}
+#sec6 .map {
+  padding-bottom: 80px;
+}
+#sec6 .bluebox {
+  width: 340px;
+  height: 340px;
+  padding: 95px 70px 90px 70px;
+  background: #0890c0;
+  bottom: -70px;
+  right: 250px;
+  position: absolute;
+}
+#sec6 .bluebox p.txt {
+  text-align: center;
+  font-size: 18px;
+  color: #fff;
+  line-height: 30px;
+}
+#sec6 .bluebox .search {
+  margin-top: 52px;
+  border-bottom: 2px solid #ebebeb;
+}
+#sec6 .bluebox .search p {
+  font-size: 16px;
+  font-weight: 300;
+  color: #fff;
+  line-height: 30px;
+}
+#sec6 .bluebox .search a {
+  width: 27px;
+  height: 27px;
+  text-indent: -9999px;
+  background: url(../image/search-icon-wht.png) no-repeat center center;
+}
+
+#sec7 {
+  position: relative;
+}
+#sec7 .sec7_inner {
+  width: 700px;
+  height: 98px;
+  position: relative;
+}
+#sec7 .sec7_inner ul {
+  position: absolute;
+  left: 150px;
+}
+#sec7 .sec7_inner ul li:nth-child(1) a {
+  background: url(../image/mainsec7-icon1.png) no-repeat center 0;
+}
+#sec7 .sec7_inner ul li:nth-child(2) a {
+  background: url(../image/mainsec7-icon2.png) no-repeat center 0;
+}
+#sec7 .sec7_inner ul li:nth-child(3) a {
+  background: url(../image/mainsec7-icon3.png) no-repeat center 0;
+}
+#sec7 .sec7_inner ul li a {
+  display: block;
+  width: 233px;
+  height: 98px;
+  border-right: 1px solid #ebebeb;
+  text-align: center;
+  font-size: 20px;
+  color: #333;
+  padding-top: 73px;
+}
+
+#sec8 {
+  position: relative;
+  margin-top: 137px;
+  height: 362px;
+}
+#sec8 .sec8_inner {
+  position: absolute;
+  top: 0;
+  right: 50%;
+  width: 50%;
+  height: 362px;
+  background: #f4f4f4;
+}
+#sec8 .sec8_inner ul {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  right: 50px;
+}
+#sec8 .sec8_inner ul li {
+  font-size: 16px;
+  color: #333;
+  margin-left: 20px;
+}
+#sec8 .sec8_inner ul li p.txt1 {
+  font-weight: bold;
+}
+#sec8 .sec8_inner ul li p.txt2 {
+  font-size: 40px;
+  margin-top: 35px;
+}
+#sec8 .sec8_inner ul li p.txt3 {
+  color: #888;
+  margin-top: 6px;
+}
+
+footer {
+  position: relative;
+  height: 220px;
+  padding: 60px 370px 62px 80px;
+}
+footer .link {
+  margin-bottom: 10px;
+}
+footer .link ul li.priv a {
+  color: #0890c0;
+  font-weight: bold;
+}
+footer .link ul li a {
+  margin-right: 45px;
+  font-size: 16px;
+  font-weight: 400;
+  color: #333;
+  line-height: 36px;
+}
+footer p {
+  font-size: 14px;
+  font-weight: 300;
+  color: #777;
+  line-height: 30px;
+}
+footer p.copyright {
+  font-size: 12px;
+}
+footer .familysite {
+  position: absolute;
+  right: 100px;
+  bottom: 100px;
+  padding: 15px 0;
+  width: 240px;
+  height: 48px;
+  display: block;
+  font-size: 16px;
+  font-weight: 300;
+  color: #333333;
+  border-bottom: 2px solid #000000;
+  cursor: pointer;
+}
+footer .familysite a {
+  display: block;
+}
+footer .familysite a.black {
+  background: url(../image/select-icon2-on.png) no-repeat right center;
+}
+footer .familysite .white_list {
+  position: relative;
+  display: none;
+}
+footer .familysite .white_list ul {
+  width: 300px;
+  background: #000;
+  position: absolute;
+  right: 0px;
+  bottom: -20px;
+}
+footer .familysite .white_list ul li a {
+  display: block;
+  padding: 12px;
+  font-size: 16px;
+  font-weight: 300;
+  color: #fff;
+}
+footer .familysite .white_list a.white {
+  position: absolute;
+  right: 10px;
+  bottom: -15px;
+  height: 48px;
+  width: 48px;
+  z-index: 99;
+  text-indent: -9999px;
+  background: url(../image/select-icon2-wht-on.png) no-repeat right center;
+}

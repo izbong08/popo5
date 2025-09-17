@@ -1,0 +1,125 @@
+@import url('./reset.css');
+
+.flex{display: flex;}
+.content_b{justify-content: space-between;}
+.align_c{align-items: center;}
+
+section{    
+    margin-top: 50px;
+}
+h2{
+    padding: 50px;
+    font-size: 50px;
+}
+h3{
+    padding-bottom: 20px;
+}
+// section1----------------------------------------
+#sec1{
+    margin: 0;
+    background-color: #0079FF;
+    height: 100vh;
+    .sec1_desc{
+        width: 50%;
+        text-align: center;        
+        color: #fff;
+        padding: 20px;
+        h1{
+            font-size: 72px;
+        }
+        p{
+            font-size: 24px;
+        }
+    }
+    figure{
+        width: 50%;                
+        img{
+            width: 100%;            
+        }
+    }
+}
+// section2----------------------------------------
+#sec2{    
+    figure{
+        text-align: center;
+        padding: 20px;
+        margin-top: 50px;
+        img{     
+            width: 50%;       
+        }
+    }
+}
+// section3----------------------------------------
+#sec3{    
+    .company{
+        width: 1140px;        
+        margin: 50px auto;
+        &:nth-child(3) figure{
+            margin-left: 70px;
+        }
+        .sec3_desc{
+            font-size: 20px;                    
+            span{
+                font-weight: bold;
+                font-size: 24px;                                
+            }
+            p{
+                padding: 20px;
+                line-height: 1.6;
+            }
+        }
+    }
+}
+// section4----------------------------------------
+#sec4{
+    height: auto;
+    .swiper-button-next{
+        right: 250px;
+    }
+    .swiper-button-prev{
+        left: 250px;
+    }
+}
+// section5----------------------------------------
+#sec5{  
+    padding-bottom: 100px;
+    .sec5_content{
+        justify-content: space-between;
+    }
+    .color{            
+        padding-left: 50px;    
+        width: 40%;
+        figure{
+            img{
+                display: block;
+                width: 50%;
+            }
+        }
+    }
+    .fonts{               
+        width: 30%;
+    }
+    .explain{
+        width: 30%;
+    }
+    p{
+        padding: 20px;
+        font-weight: bold;
+        font-size: 30px;
+        &.font{
+            font-weight: normal;
+            font-size: 18px;
+        }
+        &.ep{
+            font-size: 24px;
+            font-weight: normal;
+            line-height: 1.6;
+        }
+        a{
+            color: #0079FF;
+            &:hover{
+                border-bottom: 3px solid #0079FF;
+            }
+        }
+    }
+}

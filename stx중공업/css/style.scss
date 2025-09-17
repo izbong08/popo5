@@ -1,0 +1,430 @@
+@import './reset.css';
+
+@font-face {
+    font-family: 'IBM';
+    src: url(../fonts/IBM\ Plex\ Sans\ KR.woff2);
+}
+// 공통--------------------------
+.flex{display: flex;}
+.content-b{justify-content: space-between;}
+.align-c{align-items: center;}
+
+
+body{
+    font-family: 'IBM';
+    color: #333;
+    height: 100vh;    
+    overflow-x: hidden;
+}
+// header--------------------------
+header{
+    width: 160px;
+    height: 100%;
+    position: fixed;
+    z-index: 99;
+    background: #323232;
+    box-shadow: rgba(14, 30, 37, 0.12) 0px 2px 4px 0px, rgba(14, 30, 37, 0.32) 0px 2px 16px 0px;
+    h1{
+        background: #fff;
+        text-align: center;
+        padding: 20px 0;       
+    }
+    nav{
+        padding: 40px 15px;
+        text-align: right;
+        ul{
+            li{
+                padding-bottom: 20px;
+                a{
+                    color: #a4a4a4;
+                    font-weight: bold;
+                    font-size: 15px;
+                    display: block;
+                    &::after{
+                        content: '';
+                        background: url(../img/red_arr1.png) no-repeat;
+                        background-position: center top;
+                        display: inline-block;   
+                        vertical-align: middle;                     
+                        width: 7px;
+                        height: 12px;
+                        padding-left: 5px;
+                        opacity: 0;                 
+                    }
+                    &:hover::after{
+                        opacity: 1;
+                    }                    
+                    img{
+                        vertical-align: middle;
+                    }
+                }
+            }
+        }        
+    }
+    ul.btn{
+        text-align: center;
+        border-top: 1px solid #464646;
+        border-bottom: 1px solid #464646;
+        li{
+            flex: 1;
+            padding: 10px 0;
+            &:nth-child(1){
+                border-right: 1px solid #464646;
+            }
+        }
+    }
+    ul.sns{
+        padding: 20px;        
+        li{            
+            padding: 0 15px;
+            height: 20px;
+            a{
+                background-image: url(../img/sns_irbg.gif);
+                background-repeat: no-repeat;
+                width: 20px;
+                height: 20px;
+                display: inline-block;
+                color: transparent;
+                &.facebook{
+                    background-position: 0 0;
+                }
+                &.twitter{
+                    background-position: -50px 0;
+                }
+            }
+        }
+    }
+    .footmenu{
+        border-bottom: 1px solid #464646;
+        border-top: 1px solid #464646;
+        ul{
+            li{
+                &.familysite{
+                    border-bottom: 1px solid #464646;
+                    background: #2a2a2a;
+                }
+                &.privacy{
+                    border-bottom: 1px dashed #464646;
+                }
+                &.email{
+                    border-bottom: 1px dashed #464646;
+                }
+                &.intranet{
+                    border-bottom: 1px dashed #464646;
+                }
+                a{
+                    display: block;
+                    padding: 10px 15px;
+                    position: relative;                    
+                    &:after{
+                        content: '';
+                        background: url(../img/red_arr_s1.png) no-repeat;
+                        background-position: right;
+                        vertical-align: middle;
+                        position: absolute;
+                        top: 12px;
+                        right: 12px;
+                        width: 3px;
+                        height: 5px;
+                    }
+                    img{
+                        vertical-align: middle;
+                        display: block;
+                    }
+                }
+            }
+        }
+
+    }
+    p{
+        &.copyright{
+            padding: 20px 15px 5px 15px;
+        }
+        &.mail{
+            background: url(../img/icon_mail.gif) no-repeat;
+            background-position: left;
+            margin-left: 15px;
+            padding-left: 20px;
+        }
+        a{
+            color: #aaa;
+            font-size: 10px;
+            display: block;            
+        }
+    }
+}
+// main--------------------------
+main{
+    position: relative;
+    padding-left: 160px;  
+    transition: .35s;  
+    article{
+        width:380px;
+      height: 100vh;                
+        box-shadow: rgba(0, 0, 0, 0.19) 0px 10px 20px, rgba(0, 0, 0, 0.23) 0px 6px 6px;
+        .artimg{
+            box-sizing: border-box;
+            img{
+                vertical-align: top;
+            }
+        }
+        .txtbox{
+            border-top: 4px solid #ed1c24;
+            background: url(../img/point_red.png) no-repeat;
+            background-position: top center;
+            padding: 60px 40px 0 40px;
+            h2{
+                text-align: center;
+                img{
+                    vertical-align: top;
+                }
+            }
+        }
+        &#art1{            
+            .txtbox{                
+                .box1{
+                    padding: 50px 0;
+                    dl{
+                        background: url(../img/bg_dotline.gif) repeat-x;
+                        background-position: bottom;
+                        margin-bottom: 30px;
+                        &:nth-child(1) dt{background-position: 0 -300px;}
+                        &:nth-child(2) dt{background-position: 0 -750px;}
+                        &:nth-child(3) dt{background-position: 0 -900px;}
+                        dt{
+                            width: 80px;
+                            height: 80px;
+                            display: inline-block;
+                            margin-right: 20px;     
+                            background-image: url(../img/bg_biz.jpg);                                        
+                        }
+                        dd{
+                            display: inline-block;
+                            vertical-align: top;
+                            &.more{
+                                display: block;
+                                text-align: right;
+                            }
+                        }
+                    }
+                }
+            }
+        }
+        &#art2{    
+            .box2{
+                padding: 50px 0;
+                ul{
+                    flex-wrap: wrap;
+                    li{
+                        padding-bottom: 50px;
+                        &:nth-child(1) a{background-position: 0 0;}
+                        &:nth-child(2) a{background-position: -120px 0;}
+                        &:nth-child(3) a{background-position: -240px 0;}
+                        &:nth-child(4) a{background-position: -360px 0;}
+                        a{
+                            display: block;
+                            background-image: url(../img/bg_company.jpg);
+                            background-repeat: no-repeat;
+                            
+                            p{
+                                &.title{
+                                    padding: 120px 0 10px 0;
+                                    img{
+                                        display: block;
+                                        background-image: url(../img/red_arr_s1.png);
+                                        background-repeat: no-repeat;
+                                        background-position: right;
+                                        padding-right: 10px;
+                                    }
+                                }
+                                &.txt{
+                                    img{
+                                        vertical-align: top;
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }        
+        }
+        &#art3{            
+            .box3{                
+                padding: 50px 0;
+                img{
+                    vertical-align: top;
+                }
+                .pr-center{
+                    font-size: 12px;                    
+                    .prtitle{
+                        // width: 100%;
+                        padding-bottom: 20px;                        
+                        a{
+                            &.more{
+                                float: right;
+                            }
+                        }
+                    }
+                    ul{
+                        li{
+                            padding-bottom: 5px;
+                            background-image: url(../img/tiny_irbg.png);
+                            background-repeat: no-repeat;
+                            background-position: -10px -1292px;
+                            padding-left: 5px;
+                            &.notice{
+                                background: none;
+                                padding-left: 0;
+                                padding-bottom: 20px;
+                            }
+                            a{
+                                span{
+                                    float: right;
+                                    font-size: 10px;
+                                }
+                                dl{
+                                    dt{
+                                        padding-right: 20px;
+                                        img{
+                                            width: 100px;
+                                            height: 75px;                                            
+                                        }
+                                    }
+                                    dd{
+                                        display: block;
+                                        margin-inline-start: 20px;
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+                .recruit{
+                    border-top: 1px solid #dfdfdf;
+                    padding: 30px 0 60px 0px;
+                    background-image: url(../img/bg_recruitment.jpg);
+                    background-repeat: no-repeat;
+                    background-position: right bottom;
+                    p{
+                        width: 340px;
+                        display: block;
+                        padding-bottom: 20px;
+                        img{
+                            display: block;                            
+                        }
+                    }
+                }                
+            }
+        }
+        &#art4{
+            .txtbox{
+                .box4{
+                    padding: 50px 0;
+                    .official{
+                        p{
+                            display: block;
+                            padding-bottom: 20px;
+                        }
+                        ul{
+                            li{
+                                position: relative;
+                                background-image: url(../img/tiny_irbg.png);
+                                background-repeat: no-repeat;
+                                background-position: -10px -1286px;
+                                padding-left: 5px;
+                                padding-bottom: 5px;                                
+                                a{
+                                    font-size: 12px;
+                                    color: #666;
+                                    span{
+                                        font-size: 10px;
+                                        position: absolute;
+                                        right: 0;
+                                        bottom: 7px;
+                                    }
+                                }
+                            }
+                        }                        
+                    }
+                    .financial{
+                        p{
+                            padding-bottom: 10px;
+                            img{
+                                display: block;
+                            }
+                        }
+                        ul{
+                            padding-top: 10px;
+                            li{
+                                img{
+                                    vertical-align: top;
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+        &#art5{
+            iframe{
+                vertical-align: top;
+            }
+            .txtbox2{
+                background-image: url(../img/bg_network.gif);
+                background-repeat: no-repeat;
+                background-position: left top;
+                img{
+                    vertical-align: top;
+                }
+                .box5{
+                    background-image: url(../img/point_red.png);
+                    background-repeat: no-repeat;
+                    background-position: top center;
+                    border-top: 4px solid #ed1c24;
+                    padding: 150px 40px 250px 40px;
+                    h2{
+                        text-align: center;
+                    }                                        
+                    p{
+                        width: 175px;
+                        padding: 150px 0 0 120px;
+                        text-align: right;                        
+                    }
+                    a{
+                        &.more{
+                            padding-top: 20px;
+                            display: block;
+                        }
+                    }
+                }
+            }
+        }
+    }    
+}
+.pnbtn{
+    z-index: 2000;
+    position: fixed;
+    top: 50%;
+    right: 0;
+    transform: translateY(-50%);
+    display: flex;
+    justify-content: space-between;
+    a{
+        display: block;
+        width: 70px;
+        height: 70px;
+        &.pre{            
+            display: none;
+            margin-right: 1px;
+            background: rgba(0,0,0,0.5) url(../img/btn_slide_prev.png)no-repeat;                        
+        }
+        &.next{                  
+            background: rgba(0,0,0,0.5) url(../img/btn_slide_next.png)no-repeat;
+        }
+        &:hover{
+            background-color: rgba(255,0,0,0.5)
+        }
+        &.on{           
+        }
+    }
+}

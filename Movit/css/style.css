@@ -1,0 +1,128 @@
+@import url("./reset.css");
+.flex {
+  display: flex;
+}
+
+.content_b {
+  justify-content: space-between;
+}
+
+.align_c {
+  align-items: center;
+}
+
+section {
+  margin-top: 50px;
+}
+
+h2 {
+  padding: 50px;
+  font-size: 50px;
+}
+
+h3 {
+  padding-bottom: 20px;
+}
+
+#sec1 {
+  margin: 0;
+  background-color: #0079FF;
+  height: 100vh;
+}
+#sec1 .sec1_desc {
+  width: 50%;
+  text-align: center;
+  color: #fff;
+  padding: 20px;
+}
+#sec1 .sec1_desc h1 {
+  font-size: 72px;
+}
+#sec1 .sec1_desc p {
+  font-size: 24px;
+}
+#sec1 figure {
+  width: 50%;
+}
+#sec1 figure img {
+  width: 100%;
+}
+
+#sec2 figure {
+  text-align: center;
+  padding: 20px;
+  margin-top: 50px;
+}
+#sec2 figure img {
+  width: 50%;
+}
+
+#sec3 .company {
+  width: 1140px;
+  margin: 50px auto;
+}
+#sec3 .company:nth-child(3) figure {
+  margin-left: 70px;
+}
+#sec3 .company .sec3_desc {
+  font-size: 20px;
+}
+#sec3 .company .sec3_desc span {
+  font-weight: bold;
+  font-size: 24px;
+}
+#sec3 .company .sec3_desc p {
+  padding: 20px;
+  line-height: 1.6;
+}
+
+#sec4 {
+  height: auto;
+}
+#sec4 .swiper-button-next {
+  right: 250px;
+}
+#sec4 .swiper-button-prev {
+  left: 250px;
+}
+
+#sec5 {
+  padding-bottom: 100px;
+}
+#sec5 .sec5_content {
+  justify-content: space-between;
+}
+#sec5 .color {
+  padding-left: 50px;
+  width: 40%;
+}
+#sec5 .color figure img {
+  display: block;
+  width: 50%;
+}
+#sec5 .fonts {
+  width: 30%;
+}
+#sec5 .explain {
+  width: 30%;
+}
+#sec5 p {
+  padding: 20px;
+  font-weight: bold;
+  font-size: 30px;
+}
+#sec5 p.font {
+  font-weight: normal;
+  font-size: 18px;
+}
+#sec5 p.ep {
+  font-size: 24px;
+  font-weight: normal;
+  line-height: 1.6;
+}
+#sec5 p a {
+  color: #0079FF;
+}
+#sec5 p a:hover {
+  border-bottom: 3px solid #0079FF;
+}
